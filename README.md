@@ -53,3 +53,5 @@ Import `postman_collection.json` into Postman to test the APIs.
 ## Tech Stack
 - **Backend**: Node.js, Express, MongoDB, Mongoose, JWT, Bcrypt
 - **Frontend**: React, Vite, Axios, React Router
+
+## Author: Rutuj Raut
